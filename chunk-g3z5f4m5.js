@@ -1,4 +1,4 @@
-import{b,u,o,fe,g,B,xr,T}from"./chunk-30qea2gp.js";var vt={name:"local-uniform-bit",vertex:{header:`
+import{b,u,o,de,g,B,xr,w}from"./chunk-6emm919x.js";var _t={name:"local-uniform-bit",vertex:{header:`
 
             struct LocalUniforms {
                 uTransformMatrix:mat3x3<f32>,
@@ -15,7 +15,7 @@ import{b,u,o,fe,g,B,xr,T}from"./chunk-30qea2gp.js";var vt={name:"local-uniform-b
             {
                 vPosition = vec4(roundPixels(vPosition.xy, globalUniforms.uResolution), vPosition.zw);
             }
-        `}},qr={...vt,vertex:{...vt.vertex,header:vt.vertex.header.replace("group(1)","group(2)")}},Qt={name:"local-uniform-bit",vertex:{header:`
+        `}},qr={..._t,vertex:{..._t.vertex,header:_t.vertex.header.replace("group(1)","group(2)")}},Qt={name:"local-uniform-bit",vertex:{header:`
 
             uniform mat3 uTransformMatrix;
             uniform vec4 uColor;
@@ -125,7 +125,7 @@ import{b,u,o,fe,g,B,xr,T}from"./chunk-30qea2gp.js";var vt={name:"local-uniform-b
                 cv[2] = v.blue;
                 gl.uniform3f(ud[name].location, v.red, v.green, v.blue);
             }
-        `}];function _t(t,e,a){let f=[`
+        `}];function vt(t,e,a){let f=[`
         var v = null;
         var v2 = null;
         var t = 0;
@@ -137,7 +137,7 @@ import{b,u,o,fe,g,B,xr,T}from"./chunk-30qea2gp.js";var vt={name:"local-uniform-b
                     offset += ${v-s};
                     ${m};
                 `)}s=v}let n=f.join(`
-`);return Function("uv","data","dataInt32","offset",n)}function d(t,e){return`
+`);return new Function("uv","data","dataInt32","offset",n)}function d(t,e){return`
         for (let i = 0; i < ${t*e}; i++) {
             data[offset + (((i / ${t})|0) * 4) + (i % ${t})] = v[i];
         }
@@ -192,5 +192,5 @@ import{b,u,o,fe,g,B,xr,T}from"./chunk-30qea2gp.js";var vt={name:"local-uniform-b
         data[offset + 1] = v[1];
         data[offset + 2] = v[2];
         data[offset + 3] = v[3];
-    `};class ve extends b{constructor({buffer:t,offset:e,size:a}){super();this.uid=u("buffer"),this._resourceType="bufferResource",this._resourceId=u("resource"),this._bufferResource=!0,this.destroyed=!1,this.buffer=t,this.offset=e|0,this.size=a,this.buffer.on("change",this.onBufferChange,this)}get _gcLastUsed(){return this.buffer?._gcLastUsed??-1}set _gcLastUsed(t){if(this.buffer)this.buffer._gcLastUsed=t}onBufferChange(){this._resourceId=u("resource"),this.emit("change",this)}destroy(t=!1){if(this.destroyed=!0,t)this.buffer.destroy();this.emit("change",this),this.buffer=null,this.removeAllListeners()}}function Ze(t,e){for(let a in t.attributes){let f=t.attributes[a],s=e[a];if(s)f.format??(f.format=s.format),f.offset??(f.offset=s.offset),f.instance??(f.instance=s.instance);else if(!f.format)o(`Attribute ${a} is not present in the shader, but is present in the geometry. Unable to infer attribute details.`)}p(t)}function p(t){let{buffers:e,attributes:a}=t,f={},s={};for(let n in e){let r=e[n];f[r.uid]=0,s[r.uid]=0}for(let n in a){let r=a[n];f[r.buffer.uid]+=fe(r.format).stride}for(let n in a){let r=a[n];r.stride??(r.stride=f[r.buffer.uid]),r.start??(r.start=s[r.buffer.uid]),s[r.buffer.uid]+=fe(r.format).stride}}var oe=[];oe[T.NONE]=void 0;oe[T.DISABLED]={stencilWriteMask:0,stencilReadMask:0};oe[T.RENDERING_MASK_ADD]={stencilFront:{compare:"equal",passOp:"increment-clamp"},stencilBack:{compare:"equal",passOp:"increment-clamp"}};oe[T.RENDERING_MASK_REMOVE]={stencilFront:{compare:"equal",passOp:"decrement-clamp"},stencilBack:{compare:"equal",passOp:"decrement-clamp"}};oe[T.MASK_ACTIVE]={stencilWriteMask:0,stencilFront:{compare:"equal",passOp:"keep"},stencilBack:{compare:"equal",passOp:"keep"}};oe[T.INVERSE_MASK_ACTIVE]={stencilWriteMask:0,stencilFront:{compare:"not-equal",passOp:"keep"},stencilBack:{compare:"not-equal",passOp:"keep"}};function wt(t,e,a,f,s){if(t=Math.max(0,t),e=Math.min(e,a*f),t>=e)return 0;let n=Math.floor(t/a),r=t-n*a,i=Math.floor(e/a),l=e-i*a;if(n===i)return s[0].set(r,n,l-r,1),1;let c=0,v=n;if(r>0)s[c++].set(r,n,a-r,1),v++;if(i>v)s[c++].set(0,v,a,i-v);if(l>0)s[c++].set(0,i,l,1);return c}
-export{vt,qr,Qt,Qr,Jr,Ye,be,_t,Cr,en,ve,Ze,oe,wt};
+    `};class _e extends b{constructor({buffer:t,offset:e,size:a}){super(),this.uid=u("buffer"),this._resourceType="bufferResource",this._resourceId=u("resource"),this._bufferResource=!0,this.destroyed=!1,this.buffer=t,this.offset=e|0,this.size=a,this.buffer.on("change",this.onBufferChange,this)}get _gcLastUsed(){return this.buffer?._gcLastUsed??-1}set _gcLastUsed(t){if(this.buffer)this.buffer._gcLastUsed=t}onBufferChange(){this._resourceId=u("resource"),this.emit("change",this)}destroy(t=!1){if(this.destroyed=!0,t)this.buffer.destroy();this.emit("change",this),this.buffer=null,this.removeAllListeners()}}function Ze(t,e){for(let a in t.attributes){let f=t.attributes[a],s=e[a];if(s)f.format??(f.format=s.format),f.offset??(f.offset=s.offset),f.instance??(f.instance=s.instance);else if(!f.format)o(`Attribute ${a} is not present in the shader, but is present in the geometry. Unable to infer attribute details.`)}p(t)}function p(t){let{buffers:e,attributes:a}=t,f={},s={};for(let n in e){let r=e[n];f[r.uid]=0,s[r.uid]=0}for(let n in a){let r=a[n];f[r.buffer.uid]+=de(r.format).stride}for(let n in a){let r=a[n];r.stride??(r.stride=f[r.buffer.uid]),r.start??(r.start=s[r.buffer.uid]),s[r.buffer.uid]+=de(r.format).stride}}var oe=[];oe[w.NONE]=void 0;oe[w.DISABLED]={stencilWriteMask:0,stencilReadMask:0};oe[w.RENDERING_MASK_ADD]={stencilFront:{compare:"equal",passOp:"increment-clamp"},stencilBack:{compare:"equal",passOp:"increment-clamp"}};oe[w.RENDERING_MASK_REMOVE]={stencilFront:{compare:"equal",passOp:"decrement-clamp"},stencilBack:{compare:"equal",passOp:"decrement-clamp"}};oe[w.MASK_ACTIVE]={stencilWriteMask:0,stencilFront:{compare:"equal",passOp:"keep"},stencilBack:{compare:"equal",passOp:"keep"}};oe[w.INVERSE_MASK_ACTIVE]={stencilWriteMask:0,stencilFront:{compare:"not-equal",passOp:"keep"},stencilBack:{compare:"not-equal",passOp:"keep"}};function St(t,e,a,f,s){if(t=Math.max(0,t),e=Math.min(e,a*f),t>=e)return 0;let n=Math.floor(t/a),r=t-n*a,i=Math.floor(e/a),l=e-i*a;if(n===i)return s[0].set(r,n,l-r,1),1;let c=0,v=n;if(r>0)s[c++].set(r,n,a-r,1),v++;if(i>v)s[c++].set(0,v,a,i-v);if(l>0)s[c++].set(0,i,l,1);return c}
+export{_t,qr,Qt,Qr,Jr,Ye,be,vt,Cr,en,_e,Ze,oe,St};
