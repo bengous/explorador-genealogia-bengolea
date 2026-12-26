@@ -1,4 +1,4 @@
-import{g,u,n,fe,x,B,qt,w}from"./chunk-dr12ehjf.js";var ut={name:"local-uniform-bit",vertex:{header:`
+import{g,u,n,fe,x,B,qt,w}from"./chunk-ch8zfcb8.js";var ut={name:"local-uniform-bit",vertex:{header:`
 
             struct LocalUniforms {
                 uTransformMatrix:mat3x3<f32>,
