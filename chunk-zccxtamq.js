@@ -1,4 +1,4 @@
-import{g,u,n,fe,x,B,qt,w}from"./chunk-8z2a3yh8.js";var ut={name:"local-uniform-bit",vertex:{header:`
+import{y,u,n,pe,b,G,cr,C}from"./chunk-v0d7q8bq.js";var vt={name:"local-uniform-bit",vertex:{header:`
 
             struct LocalUniforms {
                 uTransformMatrix:mat3x3<f32>,
@@ -15,7 +15,7 @@ import{g,u,n,fe,x,B,qt,w}from"./chunk-8z2a3yh8.js";var ut={name:"local-uniform-b
             {
                 vPosition = vec4(roundPixels(vPosition.xy, globalUniforms.uResolution), vPosition.zw);
             }
-        `}},Dr={...ut,vertex:{...ut.vertex,header:ut.vertex.header.replace("group(1)","group(2)")}},Ot={name:"local-uniform-bit",vertex:{header:`
+        `}},Kr={...vt,vertex:{...vt.vertex,header:vt.vertex.header.replace("group(1)","group(2)")}},jt={name:"local-uniform-bit",vertex:{header:`
 
             uniform mat3 uTransformMatrix;
             uniform vec4 uColor;
@@ -28,7 +28,7 @@ import{g,u,n,fe,x,B,qt,w}from"./chunk-8z2a3yh8.js";var ut={name:"local-uniform-b
             {
                 gl_Position.xy = roundPixels(gl_Position.xy, uResolution);
             }
-        `}};var Nr={name:"texture-bit",vertex:{header:`
+        `}};var Xr={name:"texture-bit",vertex:{header:`
 
         struct TextureUniforms {
             uTextureMatrix:mat3x3<f32>,
@@ -44,7 +44,7 @@ import{g,u,n,fe,x,B,qt,w}from"./chunk-8z2a3yh8.js";var ut={name:"local-uniform-b
 
         `,main:`
             outColor = textureSample(uTexture, uSampler, vUV);
-        `}},Br={name:"texture-bit",vertex:{header:`
+        `}},qr={name:"texture-bit",vertex:{header:`
             uniform mat3 uTextureMatrix;
         `,main:`
             uv = (uTextureMatrix * vec3(uv, 1.0)).xy;
@@ -54,7 +54,7 @@ import{g,u,n,fe,x,B,qt,w}from"./chunk-8z2a3yh8.js";var ut={name:"local-uniform-b
 
         `,main:`
             outColor = texture(uTexture, vUV);
-        `}};class ze{constructor(t){this._syncFunctionHash=Object.create(null),this._adaptor=t,this._systemCheck()}_systemCheck(){if(!qt())throw Error("Current environment does not allow unsafe-eval, please use pixi.js/unsafe-eval module to enable support.")}ensureUniformGroup(t){let a=this.getUniformGroupData(t);t.buffer||(t.buffer=new B({data:new Float32Array(a.layout.size/4),usage:x.UNIFORM|x.COPY_DST}))}getUniformGroupData(t){return this._syncFunctionHash[t._signature]||this._initUniformGroup(t)}_initUniformGroup(t){let a=t._signature,r=this._syncFunctionHash[a];if(!r){let e=Object.keys(t.uniformStructures).map((o)=>t.uniformStructures[o]),s=this._adaptor.createUboElements(e),c=this._generateUboSync(s.uboElements);r=this._syncFunctionHash[a]={layout:s,syncFunction:c}}return this._syncFunctionHash[a]}_generateUboSync(t){return this._adaptor.generateUboSync(t)}syncUniformGroup(t,a,r){let e=this.getUniformGroupData(t);t.buffer||(t.buffer=new B({data:new Float32Array(e.layout.size/4),usage:x.UNIFORM|x.COPY_DST}));let s=null;if(!a)a=t.buffer.data,s=t.buffer.dataInt32;return r||(r=0),e.syncFunction(t.uniforms,a,s,r),!0}updateUniformGroup(t){if(t.isStatic&&!t._dirtyId)return!1;t._dirtyId=0;let a=this.syncUniformGroup(t);return t.buffer.update(),a}destroy(){this._syncFunctionHash=null}}var ye=[{type:"mat3x3<f32>",test:(t)=>t.value.a!==void 0,ubo:`
+        `}};class We{constructor(t){this._syncFunctionHash=Object.create(null),this._adaptor=t,this._systemCheck()}_systemCheck(){if(!cr())throw Error("Current environment does not allow unsafe-eval, please use pixi.js/unsafe-eval module to enable support.")}ensureUniformGroup(t){let a=this.getUniformGroupData(t);t.buffer||(t.buffer=new G({data:new Float32Array(a.layout.size/4),usage:b.UNIFORM|b.COPY_DST}))}getUniformGroupData(t){return this._syncFunctionHash[t._signature]||this._initUniformGroup(t)}_initUniformGroup(t){let a=t._signature,r=this._syncFunctionHash[a];if(!r){let e=Object.keys(t.uniformStructures).map((o)=>t.uniformStructures[o]),s=this._adaptor.createUboElements(e),c=this._generateUboSync(s.uboElements);r=this._syncFunctionHash[a]={layout:s,syncFunction:c}}return this._syncFunctionHash[a]}_generateUboSync(t){return this._adaptor.generateUboSync(t)}syncUniformGroup(t,a,r){let e=this.getUniformGroupData(t);t.buffer||(t.buffer=new G({data:new Float32Array(e.layout.size/4),usage:b.UNIFORM|b.COPY_DST}));let s=null;if(!a)a=t.buffer.data,s=t.buffer.dataInt32;return r||(r=0),e.syncFunction(t.uniforms,a,s,r),!0}updateUniformGroup(t){if(t.isStatic&&!t._dirtyId)return!1;t._dirtyId=0;let a=this.syncUniformGroup(t);return t.buffer.update(),a}destroy(){this._syncFunctionHash=null}}var Ee=[{type:"mat3x3<f32>",test:(t)=>t.value.a!==void 0,ubo:`
             var matrix = uv[name].toArray(true);
             data[offset] = matrix[0];
             data[offset + 1] = matrix[1];
@@ -125,14 +125,14 @@ import{g,u,n,fe,x,B,qt,w}from"./chunk-8z2a3yh8.js";var ut={name:"local-uniform-b
                 cv[2] = v.blue;
                 gl.uniform3f(ud[name].location, v.red, v.green, v.blue);
             }
-        `}];function ct(t,a,r){let e=[`
+        `}];function _t(t,a,r){let e=[`
         var v = null;
         var v2 = null;
         var t = 0;
         var index = 0;
         var name = null;
         var arrayOffset = null;
-    `],s=0;for(let o=0;o<t.length;o++){let i=t[o],d=i.data.name,f=!1,v=0;for(let l=0;l<ye.length;l++)if(ye[l].test(i.data)){v=i.offset/4,e.push(`name = "${d}";`,`offset += ${v-s};`,ye[l].ubo),f=!0;break}if(!f)if(i.data.size>1)v=i.offset/4,e.push(r(i,v-s));else{let l=a[i.data.type];v=i.offset/4,e.push(`
+    `],s=0;for(let o=0;o<t.length;o++){let i=t[o],d=i.data.name,f=!1,v=0;for(let l=0;l<Ee.length;l++)if(Ee[l].test(i.data)){v=i.offset/4,e.push(`name = "${d}";`,`offset += ${v-s};`,Ee[l].ubo),f=!0;break}if(!f)if(i.data.size>1)v=i.offset/4,e.push(r(i,v-s));else{let l=a[i.data.type];v=i.offset/4,e.push(`
                     v = uv.${d};
                     offset += ${v-s};
                     ${l};
@@ -141,7 +141,7 @@ import{g,u,n,fe,x,B,qt,w}from"./chunk-8z2a3yh8.js";var ut={name:"local-uniform-b
         for (let i = 0; i < ${t*a}; i++) {
             data[offset + (((i / ${t})|0) * 4) + (i % ${t})] = v[i];
         }
-    `}var ir={f32:`
+    `}var xr={f32:`
         data[offset] = v;`,i32:`
         dataInt32[offset] = v;`,u32:`
         dataInt32[offset] = v;`,"vec2<f32>":`
@@ -187,10 +187,10 @@ import{g,u,n,fe,x,B,qt,w}from"./chunk-8z2a3yh8.js";var ut={name:"local-uniform-b
         data[offset + 10] = v[8];`,"mat4x4<f32>":`
         for (let i = 0; i < 16; i++) {
             data[offset + i] = v[i];
-        }`,"mat3x2<f32>":m(3,2),"mat4x2<f32>":m(4,2),"mat2x3<f32>":m(2,3),"mat4x3<f32>":m(4,3),"mat2x4<f32>":m(2,4),"mat3x4<f32>":m(3,4)},zr={...ir,"mat2x2<f32>":`
+        }`,"mat3x2<f32>":m(3,2),"mat4x2<f32>":m(4,2),"mat2x3<f32>":m(2,3),"mat4x3<f32>":m(4,3),"mat2x4<f32>":m(2,4),"mat3x4<f32>":m(3,4)},Qr={...xr,"mat2x2<f32>":`
         data[offset] = v[0];
         data[offset + 1] = v[1];
         data[offset + 2] = v[2];
         data[offset + 3] = v[3];
-    `};class xe extends g{constructor({buffer:t,offset:a,size:r,watch:e=!0}){if(super(),this.uid=u("buffer"),this._resourceType="bufferResource",this._resourceId=u("resource"),this._bufferResource=!0,this.destroyed=!1,this.buffer=t,this.offset=a|0,this.size=r,this.watch=e,e)this.buffer.on("change",this.onBufferChange,this)}get _gcLastUsed(){return this.buffer?._gcLastUsed??-1}set _gcLastUsed(t){if(this.buffer)this.buffer._gcLastUsed=t}onBufferChange(){this._resourceId=u("resource"),this.emit("change",this)}destroy(t=!1){if(this.destroyed=!0,t)this.buffer.destroy();if(this.emit("change",this),this.watch)this.buffer.off("change",this.onBufferChange,this);this.buffer=null,this.removeAllListeners()}}function Me(t,a){for(let r in t.attributes){let e=t.attributes[r],s=a[r];if(s)e.format??(e.format=s.format),e.offset??(e.offset=s.offset),e.instance??(e.instance=s.instance);else if(!e.format)n(`Attribute ${r} is not present in the shader, but is present in the geometry. Unable to infer attribute details.`)}p(t)}function p(t){let{buffers:a,attributes:r}=t,e={},s={};for(let c in a){let o=a[c];e[o.uid]=0,s[o.uid]=0}for(let c in r){let o=r[c];e[o.buffer.uid]+=fe(o.format).stride}for(let c in r){let o=r[c];o.stride??(o.stride=e[o.buffer.uid]),o.start??(o.start=s[o.buffer.uid]),s[o.buffer.uid]+=fe(o.format).stride}}var re=[];re[w.NONE]=void 0;re[w.DISABLED]={stencilWriteMask:0,stencilReadMask:0};re[w.RENDERING_MASK_ADD]={stencilFront:{compare:"equal",passOp:"increment-clamp"},stencilBack:{compare:"equal",passOp:"increment-clamp"}};re[w.RENDERING_MASK_REMOVE]={stencilFront:{compare:"equal",passOp:"decrement-clamp"},stencilBack:{compare:"equal",passOp:"decrement-clamp"}};re[w.MASK_ACTIVE]={stencilWriteMask:0,stencilFront:{compare:"equal",passOp:"keep"},stencilBack:{compare:"equal",passOp:"keep"}};re[w.INVERSE_MASK_ACTIVE]={stencilWriteMask:0,stencilFront:{compare:"not-equal",passOp:"keep"},stencilBack:{compare:"not-equal",passOp:"keep"}};function ft(t,a,r,e,s,c){let o=r*e,i=Math.max(0,t),d=0;a=Math.min(a,o*s);while(i<a){let f=c[d++],v=a-i;if(f.x=i%r,f.y=Math.floor(i/r)%e,f.z=Math.floor(i/o),f.width=r,f.height=1,f.depthOrArrayLayers=1,f.x>0||v<r)f.width=Math.min(r-f.x,v);else if(f.y>0||v<o)f.height=Math.min(e-f.y,Math.floor(v/r));else f.height=e,f.depthOrArrayLayers=Math.floor(v/o);i+=f.width*f.height*f.depthOrArrayLayers}return d}
-export{ut,Dr,Ot,Nr,Br,ze,ye,ct,ir,zr,xe,Me,re,ft};
+    `};class Ce extends y{constructor({buffer:t,offset:a,size:r,watch:e=!0}){if(super(),this.uid=u("buffer"),this._resourceType="bufferResource",this._resourceId=u("resource"),this._bufferResource=!0,this.destroyed=!1,this.buffer=t,this.offset=a|0,this.size=r,this.watch=e,e)this.buffer.on("change",this.onBufferChange,this)}get _gcLastUsed(){return this.buffer?._gcLastUsed??-1}set _gcLastUsed(t){if(this.buffer)this.buffer._gcLastUsed=t}onBufferChange(){this._resourceId=u("resource"),this.emit("change",this)}destroy(t=!1){if(this.destroyed=!0,t)this.buffer.destroy();if(this.emit("change",this),this.watch)this.buffer.off("change",this.onBufferChange,this);this.buffer=null,this.removeAllListeners()}}function Ge(t,a){for(let r in t.attributes){let e=t.attributes[r],s=a[r];if(s)e.format??(e.format=s.format),e.offset??(e.offset=s.offset),e.instance??(e.instance=s.instance);else if(!e.format)n(`Attribute ${r} is not present in the shader, but is present in the geometry. Unable to infer attribute details.`)}p(t)}function p(t){let{buffers:a,attributes:r}=t,e={},s={};for(let c in a){let o=a[c];e[o.uid]=0,s[o.uid]=0}for(let c in r){let o=r[c];e[o.buffer.uid]+=pe(o.format).stride}for(let c in r){let o=r[c];o.stride??(o.stride=e[o.buffer.uid]),o.start??(o.start=s[o.buffer.uid]),s[o.buffer.uid]+=pe(o.format).stride}}var ie=[];ie[C.NONE]=void 0;ie[C.DISABLED]={stencilWriteMask:0,stencilReadMask:0};ie[C.RENDERING_MASK_ADD]={stencilFront:{compare:"equal",passOp:"increment-clamp"},stencilBack:{compare:"equal",passOp:"increment-clamp"}};ie[C.RENDERING_MASK_REMOVE]={stencilFront:{compare:"equal",passOp:"decrement-clamp"},stencilBack:{compare:"equal",passOp:"decrement-clamp"}};ie[C.MASK_ACTIVE]={stencilWriteMask:0,stencilFront:{compare:"equal",passOp:"keep"},stencilBack:{compare:"equal",passOp:"keep"}};ie[C.INVERSE_MASK_ACTIVE]={stencilWriteMask:0,stencilFront:{compare:"not-equal",passOp:"keep"},stencilBack:{compare:"not-equal",passOp:"keep"}};function St(t,a,r,e,s,c){let o=r*e,i=Math.max(0,t),d=0;a=Math.min(a,o*s);while(i<a){let f=c[d++],v=a-i;if(f.x=i%r,f.y=Math.floor(i/r)%e,f.z=Math.floor(i/o),f.width=r,f.height=1,f.depthOrArrayLayers=1,f.x>0||v<r)f.width=Math.min(r-f.x,v);else if(f.y>0||v<o)f.height=Math.min(e-f.y,Math.floor(v/r));else f.height=e,f.depthOrArrayLayers=Math.floor(v/o);i+=f.width*f.height*f.depthOrArrayLayers}return d}
+export{vt,Kr,jt,Xr,qr,We,Ee,_t,xr,Qr,Ce,Ge,ie,St};
