@@ -52,7 +52,7 @@ FamilySearch ne permet pas de télécharger son arbre en GEDCOM. Il faut passer 
 
 | Logiciel | Où cliquer | Aide officielle |
 |---|---|---|
-| Gramps | **Arbres familiaux** → **Exporter**, puis GEDCOM | [en anglais](https://gramps-project.org/wiki/index.php/Gramps_6.0_Wiki_Manual_-_Manage_Family_Trees) |
+| Gramps | Ouvrez votre arbre, puis **Arbres familiaux** → **Exporter…**. Choisissez **GEDCOM**, puis donnez un nom au fichier : Gramps propose « Untitled_1 ». | [en anglais](https://gramps-project.org/wiki/index.php/Gramps_6.0_Wiki_Manual_-_Manage_Family_Trees) |
 | Heredis | **Fichier** → **Exporter** → **GEDCOM** | [en français](https://help.heredis.com/wp-content/uploads/kalins-pdf/singles/comment-exporter-un-gedcom.pdf) |
 | Family Tree Maker | **File** → **Export**, puis GEDCOM dans **Output format** | [en anglais](https://support.mackiev.com/572636-Export-and-Import-of-GEDCOM-Files-in-Family-Tree-Maker) |
 | RootsMagic | Page **Files** → **Export Data** → **GEDCOM File** | [en anglais](https://help.rootsmagic.com/RM11/exporting-data.html) |

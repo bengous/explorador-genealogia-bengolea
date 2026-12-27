@@ -8,12 +8,11 @@ It works much the same everywhere: look for **Export**, then choose **GEDCOM**. 
 
 ### Geneanet
 
-1. In the **Family Tree** menu, choose **Import/Export a GEDCOM File**.
-2. On the left, choose **Export**, then **Export Family Tree**.
-3. Select **UTF-8**, then click **Download**.
-4. Unzip the `.zip`: your tree is the file `base.ged`.
+1. Open your tree, then the **Menu** next to its title, and choose the export. You can also go straight to [the export page](https://gw.geneanet.org/my-tree/operations/export).
+2. Choose **Your family tree**, in the **GEDCOM** format.
+3. Unzip the `.zip`: your tree is the file `base.ged`.
 
-[Geneanet help](https://en.geneanet.org/help/how-to-export-your-geneanet-family-tree)
+[Geneanet help](https://en.geneanet.org/help/backups-2)
 
 ### MyHeritage
 
@@ -50,7 +49,7 @@ FamilySearch does not let you download your tree as a GEDCOM. You need a partner
 
 | Program | Where to click | Official help |
 |---|---|---|
-| Gramps | **Family Trees** → **Export**, then GEDCOM | [Gramps](https://gramps-project.org/wiki/index.php/Gramps_6.0_Wiki_Manual_-_Manage_Family_Trees) |
+| Gramps | Open your tree, then **Family Trees** → **Export…**. Choose **GEDCOM**, then name the file: Gramps suggests “Untitled_1”. | [Gramps](https://gramps-project.org/wiki/index.php/Gramps_6.0_Wiki_Manual_-_Manage_Family_Trees) |
 | Heredis | **File** → **Export** → **GEDCOM** | [Heredis](https://help.heredis.com/en/export-a-complete-file-in-gedcom-format/) |
 | Family Tree Maker | **File** → **Export**, then GEDCOM under **Output format** | [Family Tree Maker](https://support.mackiev.com/572636-Export-and-Import-of-GEDCOM-Files-in-Family-Tree-Maker) |
 | RootsMagic | **Files** page → **Export Data** → **GEDCOM File** | [RootsMagic](https://help.rootsmagic.com/RM11/exporting-data.html) |
