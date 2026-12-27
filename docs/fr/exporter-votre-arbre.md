@@ -8,10 +8,10 @@ Le principe est le même partout : cherchez **Exporter**, puis choisissez **GEDC
 
 ### Geneanet
 
-1. Ouvrez votre arbre, puis **Menu**.
-2. Sous **Gestion de l'arbre**, choisissez **Sauvegarder / Exporter**, puis **Sauvegarde de l'arbre**.
-3. Choisissez **Arbre en ligne**, au format **GEDCOM (UTF-8)**.
-4. Décompressez le `.zip` : votre arbre est le fichier `base.ged`.
+1. Ouvrez votre arbre, puis **Menu** → **Exporter & Restaurer**.
+2. Choisissez **Exports et sauvegardes**.
+3. Cochez **Mon arbre en ligne**, gardez **Format GEDCOM (\*.ged)**, puis cliquez sur **Télécharger**.
+4. Décompressez le `.zip` : votre arbre est le fichier `.ged` qu'il contient.
 
 [Page de Geneanet sur l'export](https://www.geneanet.org/blog/post/2024/10/la-rubrique-exporter-votre-arbre-fait-peau-neuve)
 

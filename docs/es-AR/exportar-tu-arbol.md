@@ -8,7 +8,7 @@ En todos lados es parecido: buscá **Exportar** y elegí **GEDCOM**. Obtenés un
 
 ### Geneanet
 
-En las opciones de tu árbol, buscá la exportación y elegí **GEDCOM** en **UTF-8**. Descomprimí el `.zip`: tu árbol es el archivo `base.ged`.
+En el menú de tu árbol, buscá la exportación. Elegí tu árbol en línea, en formato **GEDCOM**, y descargalo. Descomprimí el `.zip`: tu árbol es el archivo `.ged` que contiene.
 
 [Ayuda de Geneanet](https://es.geneanet.org/ayuda/como-exportar-su-arbol-genealogico-geneanet)
 

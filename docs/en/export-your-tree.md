@@ -8,9 +8,9 @@ It works much the same everywhere: look for **Export**, then choose **GEDCOM**. 
 
 ### Geneanet
 
-1. Open your tree, then the **Menu** next to its title, and choose the export. You can also go straight to [the export page](https://gw.geneanet.org/my-tree/operations/export).
-2. Choose **Your family tree**, in the **GEDCOM** format.
-3. Unzip the `.zip`: your tree is the file `base.ged`.
+1. Open your tree, then its menu, and look for the export.
+2. Choose your online tree, in the **GEDCOM** format, and download it.
+3. Unzip the `.zip`: your tree is the `.ged` file inside.
 
 [Geneanet help](https://en.geneanet.org/help/backups-2)
 
