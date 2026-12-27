@@ -13,6 +13,7 @@ Hace falta un archivo que contenga tu árbol. La aplicación lee dos tipos:
 
 - **En Geneanet** → [descargarlo de Geneanet](exportar-tu-arbol.md#geneanet)
 - **En otro sitio o en un programa** → [exportar un archivo GEDCOM](exportar-tu-arbol.md#desde-otra-herramienta)
+- **En notas de familia** → [dárselas a una IA](crear-tu-arbol.md#con-una-ia)
 - **Todavía en ningún lado** → [crearlo gratis](crear-tu-arbol.md)
 - **Querés escribir el archivo vos** → [escribir un archivo `.genea.json`](escribir-el-archivo.md)
 

@@ -13,6 +13,7 @@ You need a file that contains your tree. The application reads two kinds:
 
 - **On Geneanet** → [get it from Geneanet](export-your-tree.md#geneanet)
 - **On another website or in a program** → [export a GEDCOM file](export-your-tree.md#from-another-tool)
+- **In family notes** → [give them to an AI](create-your-tree.md#with-an-ai)
 - **Nowhere yet** → [create it for free](create-your-tree.md)
 - **You want to write the file yourself** → [write a `.genea.json` file](write-the-file.md)
 
