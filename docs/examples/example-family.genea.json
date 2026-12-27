@@ -1,0 +1,113 @@
+{
+  "v": 2,
+  "meta": {
+    "title": "Campos Rivera",
+    "featured": "Rivera",
+    "provenance": "Familia inventada · Famille inventée · Invented family"
+  },
+  "dataset": {
+    "persons": [
+      {
+        "id": "p001",
+        "name": "Lucía Campos",
+        "given": "Lucía",
+        "surname": "Campos",
+        "sex": "F",
+        "birthDate": "1932-03-14",
+        "birthPlace": "Rosario",
+        "deathDate": "2011",
+        "deathPlace": "Córdoba",
+        "deathRaw": "2011"
+      },
+      {
+        "id": "p002",
+        "name": "Dr. Andrés Rivera",
+        "given": "Andrés",
+        "surname": "Rivera",
+        "title": "Dr.",
+        "sex": "M",
+        "birthDate": "1929",
+        "birthQualifier": "about",
+        "birthRaw": "hacia 1929",
+        "deathDate": "1998-11",
+        "deathRaw": "noviembre de 1998"
+      },
+      {
+        "id": "p003",
+        "name": "Elena Rivera",
+        "given": "Elena",
+        "surname": "Rivera",
+        "sex": "F",
+        "birthDate": "1957-06-02",
+        "birthPlace": "Córdoba"
+      },
+      {
+        "id": "p004",
+        "name": "Pablo Rivera",
+        "given": "Pablo",
+        "surname": "Rivera",
+        "sex": "M",
+        "birthDate": "1961",
+        "birthQualifier": "range",
+        "birthBounds": {
+          "min": 1960,
+          "max": 1962
+        },
+        "birthRaw": "entre 1960 y 1962"
+      },
+      {
+        "id": "p005",
+        "name": "Thomas Martin",
+        "given": "Thomas",
+        "surname": "Martin",
+        "sex": "M",
+        "birthDate": "1955",
+        "birthPlace": "Lyon"
+      },
+      {
+        "id": "p006",
+        "name": "Clara Martin",
+        "given": "Clara",
+        "surname": "Martin",
+        "sex": "F",
+        "birthDate": "1986-09-21",
+        "birthPlace": "Lyon"
+      },
+      {
+        "id": "p007",
+        "name": "Hugo Martin",
+        "given": "Hugo",
+        "surname": "Martin",
+        "sex": "M",
+        "birthDate": "1989",
+        "birthPlace": "Lyon"
+      }
+    ],
+    "families": [
+      {
+        "id": "f001",
+        "partners": [
+          "p001",
+          "p002"
+        ],
+        "marriageDate": "1955-04-30",
+        "children": [
+          "p003",
+          "p004"
+        ]
+      },
+      {
+        "id": "f002",
+        "partners": [
+          "p003",
+          "p005"
+        ],
+        "marriageDate": "1983",
+        "children": [
+          "p006",
+          "p007"
+        ]
+      }
+    ]
+  }
+}

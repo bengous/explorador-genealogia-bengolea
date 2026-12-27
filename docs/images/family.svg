@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif'>
+<rect width="860" height="500" rx="12" fill="#1C1B19"/>
+<path d="M170 86V120H300V155" fill="none" stroke="#7DB8E8" stroke-width="2.5"/>
+<path d="M430 86V120H300V155" fill="none" stroke="#7DB8E8" stroke-width="2.5"/>
+<path d="M300 155V195H170V224" fill="none" stroke="#7DB8E8" stroke-width="2.5"/>
+<path d="M300 155V195H430V224" fill="none" stroke="#7DB8E8" stroke-width="2.5"/>
+<path d="M170 276V310H430V345" fill="none" stroke="#F0B43C" stroke-width="2.5"/>
+<path d="M690 276V310H430V345" fill="none" stroke="#F0B43C" stroke-width="2.5"/>
+<path d="M430 345V385H300V414" fill="none" stroke="#F0B43C" stroke-width="2.5"/>
+<path d="M430 345V385H560V414" fill="none" stroke="#F0B43C" stroke-width="2.5"/>
+<rect x="262" y="138" width="76" height="34" rx="17" fill="#7DB8E8"/><text x="300" y="161" text-anchor="middle" font-size="18" font-weight="700" fill="#1C1B19">f001</text>
+<rect x="392" y="328" width="76" height="34" rx="17" fill="#F0B43C"/><text x="430" y="351" text-anchor="middle" font-size="18" font-weight="700" fill="#1C1B19">f002</text>
+<rect x="60" y="32" width="220" height="56" rx="8" fill="#ECE5D6"/><text x="170" y="57" text-anchor="middle" font-size="19" font-weight="600" fill="#1C1B19">Lucía Campos</text><text x="170" y="79" text-anchor="middle" font-size="16" fill="#5F584D">p001</text>
+<rect x="320" y="32" width="220" height="56" rx="8" fill="#ECE5D6"/><text x="430" y="57" text-anchor="middle" font-size="19" font-weight="600" fill="#1C1B19">Andrés Rivera</text><text x="430" y="79" text-anchor="middle" font-size="16" fill="#5F584D">p002</text>
+<rect x="60" y="222" width="220" height="56" rx="8" fill="#ECE5D6"/><text x="170" y="247" text-anchor="middle" font-size="19" font-weight="600" fill="#1C1B19">Elena Rivera</text><text x="170" y="269" text-anchor="middle" font-size="16" fill="#5F584D">p003</text>
+<rect x="320" y="222" width="220" height="56" rx="8" fill="#ECE5D6"/><text x="430" y="247" text-anchor="middle" font-size="19" font-weight="600" fill="#1C1B19">Pablo Rivera</text><text x="430" y="269" text-anchor="middle" font-size="16" fill="#5F584D">p004</text>
+<rect x="580" y="222" width="220" height="56" rx="8" fill="#ECE5D6"/><text x="690" y="247" text-anchor="middle" font-size="19" font-weight="600" fill="#1C1B19">Thomas Martin</text><text x="690" y="269" text-anchor="middle" font-size="16" fill="#5F584D">p005</text>
+<rect x="190" y="412" width="220" height="56" rx="8" fill="#ECE5D6"/><text x="300" y="437" text-anchor="middle" font-size="19" font-weight="600" fill="#1C1B19">Clara Martin</text><text x="300" y="459" text-anchor="middle" font-size="16" fill="#5F584D">p006</text>
+<rect x="450" y="412" width="220" height="56" rx="8" fill="#ECE5D6"/><text x="560" y="437" text-anchor="middle" font-size="19" font-weight="600" fill="#1C1B19">Hugo Martin</text><text x="560" y="459" text-anchor="middle" font-size="16" fill="#5F584D">p007</text>
+</svg>
