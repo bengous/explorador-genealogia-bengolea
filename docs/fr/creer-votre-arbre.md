@@ -2,16 +2,12 @@
 
 *[← Ouvrir votre arbre](ouvrir-un-arbre.md)*
 
-L'application affiche un arbre, elle ne sert pas à le saisir. Saisissez-le dans un outil gratuit, puis exportez-le.
+L'application affiche un arbre, elle ne sert pas à le saisir. Saisissez-le sur Geneanet, puis exportez-le.
 
-| | Geneanet | Gramps |
-|---|---|---|
-| Où | En ligne, dans le navigateur | Un logiciel à installer (Windows, Mac, Linux) |
-| Prix | Gratuit, sans limite de personnes | Gratuit |
-| Commencer | [Créer un arbre sur Geneanet](https://www.geneanet.org/creer-votre-arbre/) | [Télécharger Gramps](https://gramps-project.org/wiki/index.php/Download) |
-| Récupérer le fichier | [Exporter depuis Geneanet](exporter-votre-arbre.md#geneanet) | [Exporter depuis Gramps](exporter-votre-arbre.md#depuis-un-logiciel) |
+Geneanet s'utilise en ligne, dans le navigateur. C'est gratuit, sans limite de personnes.
 
-Sans rien installer, Geneanet est le plus simple.
+1. [Créez un arbre sur Geneanet](https://www.geneanet.org/creer-votre-arbre/).
+2. [Exportez-le depuis Geneanet](exporter-votre-arbre.md#geneanet).
 
 **Notez l'année de naissance de chacun, même approximative.** C'est elle qui place les personnes dans le dessin.
 

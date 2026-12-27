@@ -11,8 +11,8 @@ Il vous faut un fichier qui contient votre arbre. L'application en lit deux sort
 
 ## Où est votre arbre ?
 
-- **Sur un site** (Geneanet, MyHeritage, Ancestry…) → [le récupérer depuis le site](exporter-votre-arbre.md#depuis-un-site)
-- **Dans un logiciel** (Gramps, Heredis, Family Tree Maker…) → [le récupérer depuis le logiciel](exporter-votre-arbre.md#depuis-un-logiciel)
+- **Sur Geneanet** → [le récupérer depuis Geneanet](exporter-votre-arbre.md#geneanet)
+- **Sur un autre site ou dans un logiciel** → [exporter un fichier GEDCOM](exporter-votre-arbre.md#depuis-un-autre-outil)
 - **Nulle part pour l'instant** → [le créer gratuitement](creer-votre-arbre.md)
 - **Vous voulez écrire le fichier vous-même** → [écrire un fichier `.genea.json`](ecrire-le-fichier.md)
 

@@ -11,8 +11,8 @@ You need a file that contains your tree. The application reads two kinds:
 
 ## Where is your tree?
 
-- **On a website** (Geneanet, MyHeritage, Ancestry…) → [get it from the website](export-your-tree.md#from-a-website)
-- **In a program** (Gramps, Heredis, Family Tree Maker…) → [get it from the program](export-your-tree.md#from-a-program)
+- **On Geneanet** → [get it from Geneanet](export-your-tree.md#geneanet)
+- **On another website or in a program** → [export a GEDCOM file](export-your-tree.md#from-another-tool)
 - **Nowhere yet** → [create it for free](create-your-tree.md)
 - **You want to write the file yourself** → [write a `.genea.json` file](write-the-file.md)
 

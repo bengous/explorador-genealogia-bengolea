@@ -11,8 +11,8 @@ Hace falta un archivo que contenga tu árbol. La aplicación lee dos tipos:
 
 ## ¿Dónde está tu árbol?
 
-- **En un sitio** (Geneanet, MyHeritage, Ancestry…) → [descargarlo del sitio](exportar-tu-arbol.md#desde-un-sitio)
-- **En un programa** (Gramps, Heredis, Family Tree Maker…) → [sacarlo del programa](exportar-tu-arbol.md#desde-un-programa)
+- **En Geneanet** → [descargarlo de Geneanet](exportar-tu-arbol.md#geneanet)
+- **En otro sitio o en un programa** → [exportar un archivo GEDCOM](exportar-tu-arbol.md#desde-otra-herramienta)
 - **Todavía en ningún lado** → [crearlo gratis](crear-tu-arbol.md)
 - **Querés escribir el archivo vos** → [escribir un archivo `.genea.json`](escribir-el-archivo.md)
 

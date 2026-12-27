@@ -2,16 +2,12 @@
 
 *[← Open your tree](open-a-tree.md)*
 
-The application displays a tree; it is not where you enter one. Enter it in a free tool, then export it.
+The application displays a tree; it is not where you enter one. Enter it on Geneanet, then export it.
 
-| | Geneanet | Gramps |
-|---|---|---|
-| Where | Online, in your browser | A program to install (Windows, Mac, Linux) |
-| Price | Free, with no limit on the number of people | Free |
-| Start | [Create a tree on Geneanet](https://en.geneanet.org/create-your-family-tree/) | [Download Gramps](https://gramps-project.org/wiki/index.php/Download) |
-| Get the file | [Export from Geneanet](export-your-tree.md#geneanet) | [Export from Gramps](export-your-tree.md#from-a-program) |
+Geneanet works online, in your browser. It is free, with no limit on the number of people.
 
-If you would rather not install anything, Geneanet is the simplest.
+1. [Create a tree on Geneanet](https://en.geneanet.org/create-your-family-tree/).
+2. [Export it from Geneanet](export-your-tree.md#geneanet).
 
 **Enter everyone's year of birth, even an approximate one.** It is what places people in the drawing.
 
