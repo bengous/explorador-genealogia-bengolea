@@ -51,6 +51,8 @@ family and a partner in another; two marriages are two families.
 | `deathRaw` | text | The words of the notes. **It is what says the person is dead**: fill it for anyone the notes say died, dated or not. |
 | `uncertain` | list of texts | Paths of the fields in doubt, among `name.raw`, `name.given`, `name.surname`, `sex`, `birth`, `birth.raw`, `birth.date`, `birth.place`, `death`, `death.raw`, `death.date`, `death.place`. |
 | `page` | whole number | Page of the document the person was read on. |
+| `sources` | list | Leave out: what each fact rests on goes in the companion file. |
+| `errata` | list | Leave out, as `sources`. |
 
 ## `dataset.families[]`
 
@@ -78,5 +80,5 @@ and `after`, it repeats the bound.
 
 ## What the format cannot hold
 
-No field exists for a source per fact, a free note, an occupation, a residence, a marriage place
+No field exists for a free note, an occupation, a residence, a marriage place
 or a loose or doubtful marriage. Keep those in the companion file, never in a field meant for something else.
