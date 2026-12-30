@@ -19272,6 +19272,434 @@
             ]
           }
         ]
+      },
+      {
+        "id": "p901",
+        "name": "Francisco Antonio Díaz de Perafán de Rivera",
+        "given": "Francisco Antonio",
+        "surname": "Díaz de Perafán de Rivera",
+        "sex": "M",
+        "birthDate": "1713-02-13",
+        "birthPlace": "Buenos Aires, Argentina",
+        "birthRaw": "FRANCISCO ANTONIO DIAZ DE PERAFAN DE RIVERA: Firmaba Francisco Díaz de Perafán, nació el 13 de febrero de 1713 en Buenos Aires, y fue bautizado en la Catedral el día 20 del mismo mes y año (Lib. VI fojas 343 de bautismos).",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name",
+              "birth"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p902",
+        "name": "Gregoria Gutiérrez",
+        "given": "Gregoria",
+        "surname": "Gutiérrez",
+        "sex": "F",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p903",
+        "name": "Diego Gutiérrez",
+        "given": "Diego",
+        "surname": "Gutiérrez",
+        "sex": "M",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p904",
+        "name": "Ana Cuitiño",
+        "given": "Ana",
+        "surname": "Cuitiño",
+        "sex": "F",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p905",
+        "name": "Blas Díaz",
+        "given": "Blas",
+        "surname": "Díaz",
+        "sex": "M",
+        "deathDate": "1744",
+        "deathQualifier": "before",
+        "deathBounds": {
+          "min": null,
+          "max": 1744
+        },
+        "deathPlace": "Buenos Aires, Argentina",
+        "deathRaw": "Casas-Propiedad de doña Ignacia Perafán de Rivera, viuda de don BLAS DIAZ, con su hijo llamado Francisco Antonio, como de 25 años, y tres hijas solteras, que se mantienen del abasto de pescado y trabajo personal",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name",
+              "death"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p906",
+        "name": "Ignacia Francisca Perafán de Rivera",
+        "given": "Ignacia Francisca",
+        "surname": "Perafán de Rivera",
+        "sex": "F",
+        "birthDate": "1696-05-16",
+        "birthPlace": "Buenos Aires, Argentina",
+        "birthRaw": "Casó en la misma ciudad el 8 de octubre de 1732 (Lib. IV, fojas 398 de matrimonios de la Catedral) con doña Ignacia Francisca Perafán de Rivera, actuando como testigo don Thomas Peñalba: había nacido el 16 de mayo de 1696 y fue bautizada el 21 del mismo mes y año (Lib. IV, fojas 185 de bautismos de la Catedral), hija de don Agustín Perafán de Rivera, natural de Córdoba del Tucumán y de doña María Díaz de Espinosa, casados en Buenos Aires el 6 de julio de 1695.",
+        "deathDate": "1774-04-29",
+        "deathPlace": "Buenos Aires, Argentina",
+        "deathRaw": "Doña Ignacia Francisca Perafán de Rivera testó el 19 de julio de 1772 … En carta de su hijo a Juan Cayetano de Acevedo le comunica que su señora madre falleció el 29 de abril, fojas 3 y 4 año 1774",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name",
+              "birth",
+              "death"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p907",
+        "name": "Agustín Perafán de Rivera",
+        "given": "Agustín",
+        "surname": "Perafán de Rivera",
+        "sex": "M",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p908",
+        "name": "María Díaz de Espinosa",
+        "given": "María",
+        "surname": "Díaz de Espinosa",
+        "sex": "F",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p911",
+        "name": "Pascuala Díaz Rivera y Gutiérrez",
+        "given": "Pascuala",
+        "surname": "Díaz Rivera y Gutiérrez",
+        "sex": "F",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p912",
+        "name": "Luis Ferrá",
+        "given": "Luis",
+        "surname": "Ferrá",
+        "sex": "M",
+        "deathDate": "1755-07-16",
+        "deathPlace": "Nono, Córdoba, Argentina",
+        "deathRaw": "don Luis Ferrá, natural del Reino de Francia, de quien no se ha podido establecer fecha y lugar de nacimiento, como asimismo el nombre de sus padres, falleció en el pueblo de Nono, provincia de Córdoba del Tucumán, el día 16 de julio del año 1755, de muerte violenta por manos de un tal Jacinto Serrano",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name",
+              "death"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p913",
+        "name": "María Rosa de Pasos",
+        "given": "María Rosa",
+        "surname": "de Pasos",
+        "sex": "F",
+        "birthDate": "1720",
+        "birthQualifier": "about",
+        "birthPlace": "Córdoba, Córdoba, Argentina",
+        "birthRaw": "Don Luis Ferrá contrajo matrimonio el 29 de julio de 1746, con ROSA o MARIA ROSA DE PASOS, nacida en 1719 (según censo), hija legítima del capitán Domingo de Pazos Lezcano y doña Josefa de Peralta Salinas. Fueron sus hijos: 19 — ANDREA FERRA y PASOS, (figura Andrea Ferreira, hija de Luis Ferreira y Rosa Pasos) nacida, según censo, en 1744, casada el 24 de enero de 1767 con don José Padilla Albarracín … 29 —ECOLASTICA FERRA y PASOS, nacida en el año 1750 … 32 — HERMENEGILDO FERRA Y PAZOS, bautizado como Ermenegildo FERNANDEZ, nacido el 13 de abril de 1754, en Córdoba del Tucumán; contrajo matrimonio en dicha ciudad el 30 de enero de 1778 (folio 81 libro 119) como HERMENEGILDO FERRAT, hijo de Luis Ferrad, con doña MARIA DEL ROSARIO CEVICOS … Al fallecer don Hermenegildo el 21 de octubre de 1792, es enterrado en la Catedral de Córdoba, y en su defunción figura como HERMENEGILDO PASOS (apellido materno). libro 119 folio 154",
+        "deathDate": "1780-01-08",
+        "deathPlace": "Córdoba, Córdoba, Argentina",
+        "deathRaw": "Esta señora, doña MARIA ROSA o ROSA de PASOS, era hija legítima del capitán DOMINGO DE PASOS y de doña JOSEFA DE PERALTA, falleció y recibió sepultura en la iglesia San Roque … el 8 de enero de 1780 (libro 11%, folio 33, Catedral de Córdoba)",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name",
+              "birth",
+              "death"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p914",
+        "name": "Domingo de Pasos",
+        "given": "Domingo",
+        "surname": "de Pasos",
+        "sex": "M",
+        "birthDate": "1690-01-07",
+        "birthPlace": "Córdoba, Córdoba, Argentina",
+        "birthRaw": "El capitán DOMINGO DE PASOS (alias “CHAMINGO”), nacido el 7 de enero de 1690 y bautizado en la Catedral de Córdoba el día 22 del mismo mes, siendo hijo legítimo de don Domingo de Pasos (mayordomo general de la santa iglesia Catedral, época del obispo don José Antonio Gutiérrez y Zeballos, defensor de menores) y doña Gregoria Lescano. Contrajo matrimonio en la docta ciudad el 16 de octubre de 1719, según acta que figura a folio 192 del libro de matrimonios de la Catedral, con doña JOSEFA DE PERALTA, hija legítima del capitán Juan Porcel de Peralta y doña Francisca de Salinas, según consta en el expediente N9 9, legajo 234, año 1714 (Archivo Histórico), que he tenido a la vista.",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name",
+              "birth"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p915",
+        "name": "Josefa de Peralta",
+        "given": "Josefa",
+        "surname": "de Peralta",
+        "sex": "F",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p916",
+        "name": "Domingo de Pasos",
+        "given": "Domingo",
+        "surname": "de Pasos",
+        "sex": "M",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p917",
+        "name": "Gregoria Lescano",
+        "given": "Gregoria",
+        "surname": "Lescano",
+        "sex": "F",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p918",
+        "name": "Juan Porcel de Peralta",
+        "given": "Juan",
+        "surname": "Porcel de Peralta",
+        "sex": "M",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p919",
+        "name": "Francisca de Salinas",
+        "given": "Francisca",
+        "surname": "de Salinas",
+        "sex": "F",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p920",
+        "name": "Andrea Ferrá y Pasos",
+        "given": "Andrea",
+        "surname": "Ferrá y Pasos",
+        "sex": "F",
+        "birthDate": "1744",
+        "birthQualifier": "about",
+        "birthPlace": "Córdoba, Córdoba, Argentina",
+        "birthRaw": "Don Luis Ferrá contrajo matrimonio el 29 de julio de 1746, con ROSA o MARIA ROSA DE PASOS, nacida en 1719 (según censo), hija legítima del capitán Domingo de Pazos Lezcano y doña Josefa de Peralta Salinas. Fueron sus hijos: 19 — ANDREA FERRA y PASOS, (figura Andrea Ferreira, hija de Luis Ferreira y Rosa Pasos) nacida, según censo, en 1744, casada el 24 de enero de 1767 con don José Padilla Albarracín … 29 —ECOLASTICA FERRA y PASOS, nacida en el año 1750 … 32 — HERMENEGILDO FERRA Y PAZOS, bautizado como Ermenegildo FERNANDEZ, nacido el 13 de abril de 1754, en Córdoba del Tucumán; contrajo matrimonio en dicha ciudad el 30 de enero de 1778 (folio 81 libro 119) como HERMENEGILDO FERRAT, hijo de Luis Ferrad, con doña MARIA DEL ROSARIO CEVICOS … Al fallecer don Hermenegildo el 21 de octubre de 1792, es enterrado en la Catedral de Córdoba, y en su defunción figura como HERMENEGILDO PASOS (apellido materno). libro 119 folio 154",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name",
+              "birth"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p921",
+        "name": "Hermenegildo Ferrá y Pazos",
+        "given": "Hermenegildo",
+        "surname": "Ferrá y Pazos",
+        "sex": "M",
+        "birthDate": "1754-04-13",
+        "birthPlace": "Córdoba, Córdoba, Argentina",
+        "birthRaw": "Don Luis Ferrá contrajo matrimonio el 29 de julio de 1746, con ROSA o MARIA ROSA DE PASOS, nacida en 1719 (según censo), hija legítima del capitán Domingo de Pazos Lezcano y doña Josefa de Peralta Salinas. Fueron sus hijos: 19 — ANDREA FERRA y PASOS, (figura Andrea Ferreira, hija de Luis Ferreira y Rosa Pasos) nacida, según censo, en 1744, casada el 24 de enero de 1767 con don José Padilla Albarracín … 29 —ECOLASTICA FERRA y PASOS, nacida en el año 1750 … 32 — HERMENEGILDO FERRA Y PAZOS, bautizado como Ermenegildo FERNANDEZ, nacido el 13 de abril de 1754, en Córdoba del Tucumán; contrajo matrimonio en dicha ciudad el 30 de enero de 1778 (folio 81 libro 119) como HERMENEGILDO FERRAT, hijo de Luis Ferrad, con doña MARIA DEL ROSARIO CEVICOS … Al fallecer don Hermenegildo el 21 de octubre de 1792, es enterrado en la Catedral de Córdoba, y en su defunción figura como HERMENEGILDO PASOS (apellido materno). libro 119 folio 154",
+        "deathDate": "1792-10-21",
+        "deathPlace": "Córdoba, Córdoba, Argentina",
+        "deathRaw": "Don Luis Ferrá contrajo matrimonio el 29 de julio de 1746, con ROSA o MARIA ROSA DE PASOS, nacida en 1719 (según censo), hija legítima del capitán Domingo de Pazos Lezcano y doña Josefa de Peralta Salinas. Fueron sus hijos: 19 — ANDREA FERRA y PASOS, (figura Andrea Ferreira, hija de Luis Ferreira y Rosa Pasos) nacida, según censo, en 1744, casada el 24 de enero de 1767 con don José Padilla Albarracín … 29 —ECOLASTICA FERRA y PASOS, nacida en el año 1750 … 32 — HERMENEGILDO FERRA Y PAZOS, bautizado como Ermenegildo FERNANDEZ, nacido el 13 de abril de 1754, en Córdoba del Tucumán; contrajo matrimonio en dicha ciudad el 30 de enero de 1778 (folio 81 libro 119) como HERMENEGILDO FERRAT, hijo de Luis Ferrad, con doña MARIA DEL ROSARIO CEVICOS … Al fallecer don Hermenegildo el 21 de octubre de 1792, es enterrado en la Catedral de Córdoba, y en su defunción figura como HERMENEGILDO PASOS (apellido materno). libro 119 folio 154",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name",
+              "birth",
+              "death"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p922",
+        "name": "José Padilla Albarracín",
+        "given": "José",
+        "surname": "Padilla Albarracín",
+        "sex": "M",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p923",
+        "name": "María del Rosario Cevicos",
+        "given": "María del Rosario",
+        "surname": "Cevicos",
+        "sex": "F",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "name"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p924",
+        "name": "María Pereyra",
+        "given": "María",
+        "surname": "Pereyra",
+        "sex": "F",
+        "birthPlace": "Colonia del Sacramento, Uruguay",
+        "birthRaw": "30-3-1761: Dn. Francisco DIAZ, natural de ésta, hijo legítimo de Blas Díaz y Da. Ignacia Perafán, con Da. María PEREYRA, natural de Colonia del Sacramento, hija legítima de Dn. Luis Pereyra y Da. Josefa Márquez, viuda de Dn. Miguel Fling, que murió en Cádiz estando ella en Río Grande. Ts.: Dn. Antonio de Acevedo Sosa y Da. Ignacia Perafán. (f. 211).",
+        "sources": [
+          {
+            "kind": "research",
+            "title": "Matrimonios de la Catedral de Buenos Aires, 1747-1823",
+            "read": "2026-12-30",
+            "facts": [
+              "name",
+              "birth"
+            ]
+          }
+        ]
       }
     ],
     "families": [
@@ -23033,9 +23461,132 @@
           "p899",
           "p900"
         ],
+        "marriageDate": "1954-04-20",
+        "marriageRaw": "Hier a été célébré, à 11 h., en l'église de Saint-Thégonnec, le mariage du lieutenant Yves Guilcher, instructeur à l'école d'application du Génie, à Angers, fils de M. Guilcher, retraité de la Marine et de Mme, sage-femme à Saint-Thégonnec, Mile Marie-Thérèse Pouliquen, fille de M. . et Mme Pouliquen, commerçants à Saint-Thégonnec",
         "children": [
           "p167"
         ]
+      },
+      {
+        "id": "f344",
+        "partners": [
+          "p901",
+          "p902"
+        ],
+        "children": [
+          "p629",
+          "p911"
+        ]
+      },
+      {
+        "id": "f345",
+        "partners": [
+          "p905",
+          "p906"
+        ],
+        "marriageDate": "1732-10-08",
+        "marriageRaw": "Casó en la misma ciudad el 8 de octubre de 1732 (Lib. IV, fojas 398 de matrimonios de la Catedral) con doña Ignacia Francisca Perafán de Rivera, actuando como testigo don Thomas Peñalba: había nacido el 16 de mayo de 1696 y fue bautizada el 21 del mismo mes y año (Lib. IV, fojas 185 de bautismos de la Catedral), hija de don Agustín Perafán de Rivera, natural de Córdoba del Tucumán y de doña María Díaz de Espinosa, casados en Buenos Aires el 6 de julio de 1695.",
+        "children": [
+          "p901"
+        ]
+      },
+      {
+        "id": "f346",
+        "partners": [
+          "p907",
+          "p908"
+        ],
+        "marriageDate": "1695-07-06",
+        "marriageRaw": "Casó en la misma ciudad el 8 de octubre de 1732 (Lib. IV, fojas 398 de matrimonios de la Catedral) con doña Ignacia Francisca Perafán de Rivera, actuando como testigo don Thomas Peñalba: había nacido el 16 de mayo de 1696 y fue bautizada el 21 del mismo mes y año (Lib. IV, fojas 185 de bautismos de la Catedral), hija de don Agustín Perafán de Rivera, natural de Córdoba del Tucumán y de doña María Díaz de Espinosa, casados en Buenos Aires el 6 de julio de 1695.",
+        "children": [
+          "p906"
+        ]
+      },
+      {
+        "id": "f348",
+        "partners": [
+          "p903",
+          "p904"
+        ],
+        "children": [
+          "p902"
+        ]
+      },
+      {
+        "id": "f349",
+        "partners": [
+          "p920",
+          "p922"
+        ],
+        "marriageDate": "1767-01-24",
+        "marriageRaw": "Don Luis Ferrá contrajo matrimonio el 29 de julio de 1746, con ROSA o MARIA ROSA DE PASOS, nacida en 1719 (según censo), hija legítima del capitán Domingo de Pazos Lezcano y doña Josefa de Peralta Salinas. Fueron sus hijos: 19 — ANDREA FERRA y PASOS, (figura Andrea Ferreira, hija de Luis Ferreira y Rosa Pasos) nacida, según censo, en 1744, casada el 24 de enero de 1767 con don José Padilla Albarracín … 29 —ECOLASTICA FERRA y PASOS, nacida en el año 1750 … 32 — HERMENEGILDO FERRA Y PAZOS, bautizado como Ermenegildo FERNANDEZ, nacido el 13 de abril de 1754, en Córdoba del Tucumán; contrajo matrimonio en dicha ciudad el 30 de enero de 1778 (folio 81 libro 119) como HERMENEGILDO FERRAT, hijo de Luis Ferrad, con doña MARIA DEL ROSARIO CEVICOS … Al fallecer don Hermenegildo el 21 de octubre de 1792, es enterrado en la Catedral de Córdoba, y en su defunción figura como HERMENEGILDO PASOS (apellido materno). libro 119 folio 154",
+        "children": []
+      },
+      {
+        "id": "f350",
+        "partners": [
+          "p921",
+          "p923"
+        ],
+        "marriageDate": "1778-01-30",
+        "marriageRaw": "Don Luis Ferrá contrajo matrimonio el 29 de julio de 1746, con ROSA o MARIA ROSA DE PASOS, nacida en 1719 (según censo), hija legítima del capitán Domingo de Pazos Lezcano y doña Josefa de Peralta Salinas. Fueron sus hijos: 19 — ANDREA FERRA y PASOS, (figura Andrea Ferreira, hija de Luis Ferreira y Rosa Pasos) nacida, según censo, en 1744, casada el 24 de enero de 1767 con don José Padilla Albarracín … 29 —ECOLASTICA FERRA y PASOS, nacida en el año 1750 … 32 — HERMENEGILDO FERRA Y PAZOS, bautizado como Ermenegildo FERNANDEZ, nacido el 13 de abril de 1754, en Córdoba del Tucumán; contrajo matrimonio en dicha ciudad el 30 de enero de 1778 (folio 81 libro 119) como HERMENEGILDO FERRAT, hijo de Luis Ferrad, con doña MARIA DEL ROSARIO CEVICOS … Al fallecer don Hermenegildo el 21 de octubre de 1792, es enterrado en la Catedral de Córdoba, y en su defunción figura como HERMENEGILDO PASOS (apellido materno). libro 119 folio 154",
+        "children": []
+      },
+      {
+        "id": "f351",
+        "partners": [
+          "p912",
+          "p913"
+        ],
+        "marriageDate": "1746-07-29",
+        "marriageRaw": "La partida de casamiento mencionada precedentemente figura a folio 231 en el registro de matrimonios de la iglesia Catedral de Córdoba, con fecha 29 de julio de 1746, y en ella se menciona a don LUIS FERNANDEZ, del Reino de Francia, con doña ROSA PASOS, hija legítima de don Domingo Pasos y doña Josefa Peralta",
+        "children": [
+          "p628",
+          "p920",
+          "p921"
+        ]
+      },
+      {
+        "id": "f352",
+        "partners": [
+          "p914",
+          "p915"
+        ],
+        "marriageDate": "1719-10-16",
+        "marriageRaw": "El capitán DOMINGO DE PASOS (alias “CHAMINGO”), nacido el 7 de enero de 1690 y bautizado en la Catedral de Córdoba el día 22 del mismo mes, siendo hijo legítimo de don Domingo de Pasos (mayordomo general de la santa iglesia Catedral, época del obispo don José Antonio Gutiérrez y Zeballos, defensor de menores) y doña Gregoria Lescano. Contrajo matrimonio en la docta ciudad el 16 de octubre de 1719, según acta que figura a folio 192 del libro de matrimonios de la Catedral, con doña JOSEFA DE PERALTA, hija legítima del capitán Juan Porcel de Peralta y doña Francisca de Salinas, según consta en el expediente N9 9, legajo 234, año 1714 (Archivo Histórico), que he tenido a la vista.",
+        "children": [
+          "p913"
+        ]
+      },
+      {
+        "id": "f353",
+        "partners": [
+          "p916",
+          "p917"
+        ],
+        "children": [
+          "p914"
+        ]
+      },
+      {
+        "id": "f354",
+        "partners": [
+          "p918",
+          "p919"
+        ],
+        "children": [
+          "p915"
+        ]
+      },
+      {
+        "id": "f355",
+        "partners": [
+          "p901",
+          "p924"
+        ],
+        "marriageDate": "1761-03-30",
+        "marriageRaw": "30-3-1761: Dn. Francisco DIAZ, natural de ésta, hijo legítimo de Blas Díaz y Da. Ignacia Perafán, con Da. María PEREYRA, natural de Colonia del Sacramento, hija legítima de Dn. Luis Pereyra y Da. Josefa Márquez, viuda de Dn. Miguel Fling, que murió en Cádiz estando ella en Río Grande. Ts.: Dn. Antonio de Acevedo Sosa y Da. Ignacia Perafán. (f. 211).",
+        "children": []
       }
     ]
   }
