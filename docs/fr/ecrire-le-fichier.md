@@ -80,6 +80,7 @@ Ajoutez un qualificatif à côté de la date. Pour le décès, les champs s'appe
 |---|---|
 | `title` | Le titre. Obligatoire. |
 | `featured` | Un nom de famille à mettre en avant : ses noms s'affichent en priorité. |
+| `pivot` | Le numéro de la personne autour de laquelle dessiner tout l'arbre. Sans lui, l'application la choisit. |
 | `provenance` | D'où viennent les informations. Texte libre. |
 
 ### Une personne (`persons`)

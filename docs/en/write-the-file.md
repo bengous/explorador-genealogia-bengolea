@@ -80,6 +80,7 @@ Add a qualifier next to the date. For a death, the fields are `deathQualifier` a
 |---|---|
 | `title` | The title. Required. |
 | `featured` | A surname to put forward: its names are shown first. |
+| `pivot` | The id of the person the whole tree is drawn around. Without it, the application picks one. |
 | `provenance` | Where the information comes from. Free text. |
 
 ### A person (`persons`)

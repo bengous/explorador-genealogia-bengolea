@@ -80,6 +80,7 @@ Agregá un calificador al lado de la fecha. Para la muerte, los campos se llaman
 |---|---|
 | `title` | El título. Obligatorio. |
 | `featured` | Un apellido para destacar: sus nombres se muestran con prioridad. |
+| `pivot` | El número de la persona alrededor de la cual se dibuja todo el árbol. Sin él, la aplicación la elige. |
 | `provenance` | De dónde viene la información. Texto libre. |
 
 ### Una persona (`persons`)

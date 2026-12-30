@@ -27,6 +27,7 @@ family and a partner in another; two marriages are two families.
 |---|---|---|
 | `title` | **required**, text | Name of the tree, shown at the top of the application. |
 | `featured` | text | A surname to put forward: its bearers are labelled first. |
+| `pivot` | text | Id of the person the whole tree is drawn around. Leave out unless asked: the application picks one. |
 | `provenance` | text | Where the tree comes from: whose notes, which documents. |
 
 ## `dataset.persons[]`
