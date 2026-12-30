@@ -10725,6 +10725,15 @@
               "birth",
               "death"
             ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "birth",
+              "death"
+            ]
           }
         ]
       },
@@ -12002,6 +12011,14 @@
               "name",
               "death"
             ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "death"
+            ]
           }
         ]
       },
@@ -12026,6 +12043,15 @@
             "read": "2026-12-29",
             "facts": [
               "name",
+              "birth",
+              "death"
+            ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
               "birth",
               "death"
             ]
@@ -12935,6 +12961,14 @@
               "name",
               "birth"
             ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "birth"
+            ]
           }
         ]
       },
@@ -12963,6 +12997,14 @@
               "birth",
               "death"
             ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "death"
+            ]
           }
         ]
       },
@@ -12987,6 +13029,14 @@
             "read": "2026-12-29",
             "facts": [
               "name",
+              "death"
+            ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
               "death"
             ]
           }
@@ -17596,6 +17646,11 @@
               "birth",
               "death"
             ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30"
           }
         ]
       },
@@ -17618,6 +17673,14 @@
               "name",
               "birth"
             ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "birth"
+            ]
           }
         ]
       },
@@ -17638,6 +17701,14 @@
             "read": "2026-12-29",
             "facts": [
               "name",
+              "birth"
+            ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
               "birth"
             ]
           }
@@ -17684,6 +17755,14 @@
               "name",
               "birth"
             ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "birth"
+            ]
           }
         ]
       },
@@ -17709,6 +17788,11 @@
               "birth",
               "death"
             ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30"
           }
         ]
       },
@@ -17731,6 +17815,11 @@
               "name",
               "birth"
             ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30"
           }
         ]
       },
@@ -17751,6 +17840,14 @@
             "read": "2026-12-29",
             "facts": [
               "name",
+              "birth"
+            ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
               "birth"
             ]
           }
@@ -18952,6 +19049,15 @@
               "birth",
               "death"
             ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
+              "birth",
+              "death"
+            ]
           }
         ]
       },
@@ -18973,6 +19079,14 @@
             "read": "2026-12-29",
             "facts": [
               "name",
+              "birth"
+            ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
               "birth"
             ]
           }
@@ -18997,6 +19111,11 @@
               "name",
               "birth"
             ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30"
           }
         ]
       },
@@ -19020,6 +19139,11 @@
               "name",
               "birth"
             ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30"
           }
         ]
       },
@@ -19044,6 +19168,11 @@
               "name",
               "birth"
             ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30"
           }
         ]
       },
@@ -19070,6 +19199,14 @@
             "facts": [
               "name",
               "birth",
+              "death"
+            ]
+          },
+          {
+            "kind": "research",
+            "title": "Los Herrera y Díaz Herrera",
+            "read": "2026-12-30",
+            "facts": [
               "death"
             ]
           }
